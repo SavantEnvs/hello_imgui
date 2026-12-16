@@ -1,0 +1,10 @@
+project: savantenvs/hello_imgui
+target: fuzz_settings_ini
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_settings_ini/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_settings_ini
+    libfuzzer: true
+    timeout: 10
+    dictionary: /mayhem/mayhem/fuzz_settings_ini/fuzz_settings_ini.dict

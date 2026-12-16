@@ -1,0 +1,9 @@
+project: savantenvs/hello_imgui
+target: fuzz_cwd_ini
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_cwd_ini/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_cwd_ini
+    libfuzzer: true
+    timeout: 10

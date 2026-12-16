@@ -1,0 +1,9 @@
+project: savantenvs/hello_imgui
+target: fuzz_inputtext_json
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_inputtext_json/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_inputtext_json
+    libfuzzer: true
+    timeout: 10

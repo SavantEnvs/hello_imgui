@@ -1,0 +1,9 @@
+project: savantenvs/hello_imgui
+target: fuzz_image_decode
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_image_decode/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_image_decode
+    libfuzzer: true
+    timeout: 10
